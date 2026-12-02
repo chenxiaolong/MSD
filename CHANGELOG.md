@@ -9,6 +9,8 @@
 
 ### Unreleased
 
+* Update dependencies for 17 QPR2 ([PR #140])
+
 ### Version 2.7
 
 * Update Simplified Chinese translations ([PR #137])
@@ -265,3 +267,4 @@
 [PR #135]: https://github.com/chenxiaolong/MSD/pull/135
 [PR #137]: https://github.com/chenxiaolong/MSD/pull/137
 [PR #138]: https://github.com/chenxiaolong/MSD/pull/138
+[PR #140]: https://github.com/chenxiaolong/MSD/pull/140
