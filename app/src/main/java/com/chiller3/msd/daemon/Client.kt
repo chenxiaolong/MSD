@@ -52,13 +52,13 @@ class Client : Closeable {
         val openFds = mutableListOf<ParcelFileDescriptor>()
 
         try {
-            for (device in devices) {
+            for ((uri) in devices) {
                 try {
-                    val fd = context.contentResolver.openFileDescriptor(device.uri, "r")
-                        ?: throw IOException("File provider recently crashed for ${device.uri}")
+                    val fd = context.contentResolver.openFileDescriptor(uri, "r")
+                        ?: throw IOException("File provider recently crashed for $uri")
                     openFds.add(fd)
                 } catch (e: Exception) {
-                    throw IOException("Failed to open image: ${device.uri}", e)
+                    throw IOException("Failed to open image: $uri", e)
                 }
             }
 

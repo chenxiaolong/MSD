@@ -35,7 +35,7 @@ class Preferences(context: Context) {
                 remove(key)
             }
 
-            for ((i, rule) in devices.withIndex()) {
+            for ([i, rule] in devices.withIndex()) {
                 rule.toRawPreferences(this, "${PREF_DEVICE_PREFIX}${i}_")
             }
         }

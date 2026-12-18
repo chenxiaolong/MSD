@@ -145,7 +145,7 @@ data class GetFunctionsResponse(val functions: Map<String, String>) : ResponseMe
             val numFunctions = stream.inputStream.readByte().toInt()
             val functions = TreeMap<String, String>()
 
-            for (i in 0 until numFunctions) {
+            repeat(numFunctions) {
                 val config = stream.inputStream.readData()
                 val function = stream.inputStream.readData()
                 functions[String(config)] = String(function)
@@ -161,7 +161,7 @@ data class GetFunctionsResponse(val functions: Map<String, String>) : ResponseMe
         }
 
         stream.outputStream.writeByte(functions.size.toByte())
-        for ((config, function) in functions) {
+        for ([config, function] in functions) {
             stream.outputStream.writeData(config.toByteArray())
             stream.outputStream.writeData(function.toByteArray())
         }
@@ -195,7 +195,7 @@ data class SetMassStorageRequest(val devices: List<MassStorageDevice>) : Request
             val numDevices = stream.inputStream.readByte().toInt()
             val devices = mutableListOf<MassStorageDevice>()
 
-            for (i in 0 until numDevices) {
+            repeat(numDevices) {
                 val device = MassStorageDevice.fromSocket(stream)
                 devices.add(device)
             }
@@ -262,7 +262,7 @@ data class GetMassStorageResponse(val devices: List<ActiveMassStorageDevice>) : 
             val numDevices = stream.inputStream.readByte().toInt()
             val devices = mutableListOf<ActiveMassStorageDevice>()
 
-            for (i in 0 until numDevices) {
+            repeat(numDevices) {
                 val device = ActiveMassStorageDevice.fromSocket(stream)
                 devices.add(device)
             }

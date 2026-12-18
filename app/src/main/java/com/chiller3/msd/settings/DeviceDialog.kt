@@ -58,7 +58,7 @@ fun DeviceDialog(
         title = { Text(text = actionTitle(type)) },
         text = {
             PreferenceColumn(fillScreen = false) {
-                itemsIndexed(choices) { index, (result, text) ->
+                itemsIndexed(choices) { index, [result, text] ->
                     Preference(
                         onClick = { onSelect(result) },
                         shapes = betterSegmentedShapes(index = index, count = choices.size),

@@ -403,7 +403,7 @@ private fun activeFunctionsSummary(functions: Map<String, String>) = if (functio
     buildString {
         var first = true
 
-        for ((config, function) in functions) {
+        for ([config, function] in functions) {
             if (first) {
                 first = false
             } else {
