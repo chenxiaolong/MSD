@@ -9,6 +9,8 @@
 
 ### Unreleased
 
+* Update dependencies ([PR #143])
+
 ### Version 2.8
 
 * Update dependencies for 17 QPR2 ([PR #140])
@@ -270,3 +272,4 @@
 [PR #137]: https://github.com/chenxiaolong/MSD/pull/137
 [PR #138]: https://github.com/chenxiaolong/MSD/pull/138
 [PR #140]: https://github.com/chenxiaolong/MSD/pull/140
+[PR #143]: https://github.com/chenxiaolong/MSD/pull/143
