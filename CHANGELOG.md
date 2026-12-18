@@ -9,6 +9,7 @@
 
 ### Unreleased
 
+* Make error details dialog content scrollable ([PR #142])
 * Update dependencies ([PR #143])
 
 ### Version 2.8
@@ -272,4 +273,5 @@
 [PR #137]: https://github.com/chenxiaolong/MSD/pull/137
 [PR #138]: https://github.com/chenxiaolong/MSD/pull/138
 [PR #140]: https://github.com/chenxiaolong/MSD/pull/140
+[PR #142]: https://github.com/chenxiaolong/MSD/pull/142
 [PR #143]: https://github.com/chenxiaolong/MSD/pull/143
