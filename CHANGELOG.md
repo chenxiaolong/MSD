@@ -7,7 +7,7 @@
     to update the actual links at the bottom of the file.
 -->
 
-### Unreleased
+### Version 2.9
 
 * Make error details dialog content scrollable ([PR #142])
 * Update dependencies ([PR #143])
